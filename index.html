@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Magiczne kartki Elizy</title>
+<meta name="claude:search" content="Wesoła jednostronicowa strona z ręcznie rysowanymi kartkami pocztowymi Elizy z Warszawy. Pokazuje urocze kartki z kotami i świąteczne motywy, proste ceny pojedynczych kartek i zestawów, galerię oraz sposób zamawiania przez wiadomość na Instagramie. Kolorowy, bajkowy styl jak mały stragan z ręcznie robionymi kartkami.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Quicksand:wght@500;700&display=swap">
+<style>
+:root{--bg:#fff8ea;--ink:#1d2147;--muted:#5a5f86;--blue:#2236d6;--red:#e63a4a;--sun:#ffd23f;--mint:#c4f0e2;--paper:#ffffff;--line:#1d214722;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14163a;--ink:#fff4dc;--muted:#b9bce0;--blue:#8fa0ff;--red:#ff7482;--sun:#ffd23f;--mint:#1f4a49;--line:#fff4dc33}}
+:root[data-theme="dark"]{--bg:#14163a;--ink:#fff4dc;--muted:#b9bce0;--blue:#8fa0ff;--red:#ff7482;--sun:#ffd23f;--mint:#1f4a49;--line:#fff4dc33}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 1.05rem/1.65 Quicksand,"Trebuchet MS",sans-serif}
+h1,h2,h3{font-family:"Baloo 2","Comic Sans MS",cursive;line-height:1.05;margin:0}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;flex-wrap:wrap}
+.logo{font:800 1.3rem "Baloo 2",cursive;text-decoration:none;color:var(--blue)}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:700}
+nav a:hover{color:var(--red)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center;padding:28px 0 64px}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:800;color:var(--blue)}
+.hero h1 span{display:block;color:var(--red);font-size:.62em}
+.hero p{max-width:34ch;font-size:1.2rem}
+.pl{color:var(--muted);font-size:.95rem}
+.btn{display:inline-block;background:var(--red);color:#fff;padding:12px 24px;border-radius:999px;font-weight:700;text-decoration:none;box-shadow:0 5px 0 #a8202e;transition:transform .15s}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #a8202e}
+.btn.alt{background:var(--sun);color:#1d2147;box-shadow:0 5px 0 #c99a00}
+.stack{position:relative;height:430px}
+.stack figure{position:absolute;margin:0;background:var(--paper);padding:10px 10px 30px;border-radius:6px;box-shadow:0 10px 24px #0003;width:56%}
+.stack img{width:100%;display:block;border-radius:3px}
+.stack figure:nth-child(1){left:0;top:30px;transform:rotate(-7deg)}
+.stack figure:nth-child(2){right:0;top:0;transform:rotate(6deg);z-index:2}
+.stack figure:nth-child(3){left:22%;top:150px;transform:rotate(-2deg);width:50%;z-index:3}
+section{padding:56px 0}
+h2{font-size:clamp(2rem,5vw,3rem);color:var(--blue);margin-bottom:12px}
+.band{background:var(--sun);color:#1d2147}
+.band h2{color:#1d2147}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:center}
+.about figure{margin:0;background:var(--paper);padding:10px;border-radius:6px;transform:rotate(-3deg);box-shadow:0 10px 24px #0003}
+.about img{width:100%;display:block}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:28px;margin-top:28px}
+.card{background:var(--paper);color:#1d2147;padding:10px 10px 14px;border-radius:6px;box-shadow:0 8px 20px #0002;position:relative}
+.card:nth-child(odd){transform:rotate(-1.5deg)}
+.card:nth-child(even){transform:rotate(1.5deg)}
+.card::before{content:"";position:absolute;top:-10px;left:50%;width:70px;height:20px;margin-left:-35px;background:#ffd23fcc;transform:rotate(-3deg)}
+.card img{width:100%;aspect-ratio:3/4;object-fit:contain;display:block;cursor:zoom-in}
+.card h3{font-size:1.15rem;margin:10px 4px 0}
+.card p{margin:2px 4px 0;color:var(--red);font-weight:700}
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;margin-top:26px}
+.price{background:var(--paper);color:#1d2147;border:3px solid #1d2147;border-radius:22px;padding:24px;text-align:center}
+.price.best{background:var(--red);color:#fff;border-color:#a8202e}
+.price b{display:block;font:800 2.6rem "Baloo 2",cursive;line-height:1}
+.price small{display:block;margin-top:8px;opacity:.85}
+.note{margin-top:18px;max-width:60ch}
+.gal{columns:3 200px;column-gap:16px;margin-top:24px}
+.gal img{width:100%;display:block;margin:0 0 16px;border-radius:10px;background:#fff;cursor:zoom-in;border:2px solid var(--line)}
+.contact{text-align:center}
+.contact p{max-width:46ch;margin:0 auto 20px}
+.handle{font:800 1.5rem "Baloo 2",cursive;color:var(--red);margin:6px 0 22px}
+footer{padding:28px 0 40px;text-align:center;color:var(--muted)}
+dialog{border:0;padding:12px;border-radius:12px;background:#fff;max-width:92vw;max-height:92vh}
+dialog::backdrop{background:#000b}
+dialog img{max-width:100%;max-height:78vh;display:block;margin:0 auto}
+dialog button{display:block;margin:10px auto 0;border:0;background:var(--red);color:#fff;font:700 1rem Quicksand,sans-serif;padding:8px 22px;border-radius:999px;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media (max-width:760px){.hero,.about{grid-template-columns:1fr}.stack{height:360px}.about figure{max-width:300px;margin:0 auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="logo" href="#top">Kartki Elizy</a>
+<nav><a href="#about">O mnie</a><a href="#postcards">Kartki</a><a href="#prices">Ceny</a><a href="#gallery">Galeria</a><a href="#contact">Kontakt</a></nav></header>
+<main id="top">
+<div class="hero">
+<div>
+<h1>Cześć, jestem Eliza<span>i rysuję urocze kartki</span></h1>
+<p>Mieszkam w Warszawie i bardzo chcę podzielić się z Tobą moim magicznym światem pełnym błyszczących kotów, kul śnieżnych i śpiących gwiazdek.</p>
+<p class="pl">Rysowane markerami w Warszawie.</p>
+<p><a class="btn" href="#postcards">Zobacz kartki</a> &nbsp; <a class="btn alt" href="#contact">Zamów</a></p>
+</div>
+<div class="stack" aria-hidden="true">
+<figure><img data-k="party" alt=""></figure>
+<figure><img data-k="globe" alt=""></figure>
+<figure><img data-k="tree" alt=""></figure>
+</div>
+</div>
+</main>
+</div>
+
+<section class="band" id="about"><div class="wrap about">
+<figure><img data-k="sleep" alt="Dwa śpiące koty, różowy i pomarańczowy, pod kołdrą w serduszka, z uśmiechniętymi gwiazdkami i księżycem"></figure>
+<div>
+<h2>Trochę o mnie</h2>
+<p>Mam na imię Eliza, mieszkam w Warszawie i rysuję markerami. Każda kartka zaczyna się od prawdziwego rysunku na papierze: puszyste koty, uśmiechnięte gwiazdki, kule śnieżne i mnóstwo kolorów.</p>
+<p>Robię je po to, żeby przynieść komuś mały uśmiech w ciągu dnia, i cieszę się, że tu jesteś.</p>
+</div></div></section>
+
+<section id="postcards"><div class="wrap">
+<h2>Kartki</h2>
+<p>Na razie siedem małych światów. Kliknij kartkę, żeby zobaczyć ją większą.</p>
+<div class="cards">
+<div class="card"><img data-k="snail" alt="Ślimak ze skorupką jak kula śnieżna i napisem Happy New Year 2027"><h3>Ślimak w kuli śnieżnej</h3><p>Szczęśliwego Nowego Roku 2027</p></div>
+<div class="card"><img data-k="tree" alt="Puszysty zielony kot w kształcie choinki z prezentami"><h3>Kot-choinka</h3><p>Wesołych Świąt</p></div>
+<div class="card"><img data-k="globe" alt="Kot w kuli śnieżnej z ogonem jak laska cukrowa"><h3>Kotek w kuli śnieżnej</h3><p>Wesołych Świąt</p></div>
+<div class="card"><img data-k="party" alt="Niebieski puszysty kot w czapeczce z kolorowymi guzikami"><h3>Kot w czapeczce</h3><p>Wesołych Świąt</p></div>
+<div class="card"><img data-k="sleep" alt="Dwa śpiące koty pod kołdrą w serduszka"><h3>Słodkie sny</h3><p>Na każdy dzień</p></div>
+<div class="card"><img data-k="cozy" alt="Kot owinięty gwiezdnym kocem z kubkiem herbaty, roślinką i lampką nocną"><h3>Kot w gwiezdnym kocu</h3><p>Cichy wieczór</p></div>
+<div class="card"><img data-k="city" alt="Różowy puszysty kot skaczący nad kolorowymi kamienicami i gwiazdami"><h3>Kot nad kamienicami</h3><p>Magiczne miasto</p></div>
+<div class="card"><img data-k="cloud" alt="Czarno-biały kot-chmurka wśród gwiazd, księżyca i komety"><h3>Kot-chmurka</h3><p>Czarno-biała magia</p></div>
+</div></div></section>
+
+<section class="band" id="prices"><div class="wrap">
+<h2>Ceny</h2>
+<p>Proste i małe, bo kartki są po to, żeby się nimi dzielić.</p>
+<div class="prices">
+<div class="price"><b>10 zł</b>1 kartka<small>Wybierz swoją ulubioną</small></div>
+<div class="price"><b>18 zł</b>2 kartki<small>Po 9 zł za sztukę</small></div>
+<div class="price"><b>24 zł</b>3 kartki<small>Po 8 zł za sztukę</small></div>
+<div class="price best"><b>32 zł</b>4 kartki + 1 gratis<small>Od 4 kartek jedna jest w prezencie!</small></div>
+</div>
+<p class="note">Cała kolekcja (7 kartek) kosztuje 48 zł: płacisz za 6, a siódma jest gratis. Koszt wysyłki zależy od miejsca zamieszkania, więc napisz do mnie, a podam dokładną cenę przed płatnością. Możliwy jest też odbiór osobisty w Warszawie.</p>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+<h2>Galeria</h2>
+<p>Mały wgląd w moje rysunki.</p>
+<div class="gal" id="gal"></div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+<h2>Porozmawiajmy</h2>
+<p>Napisz, które kartki chcesz i z jakiego miasta jesteś, a odpiszę z kwotą i sposobem płatności.</p>
+<div class="handle">@confusedizzy</div>
+<a class="btn" href="https://www.instagram.com/confusedizzy" target="_blank" rel="noopener">Napisz do mnie na Instagramie</a>
+</div></section>
+
+<footer>Zrobione z miłością przez Elizę w Warszawie</footer>
+
+<dialog id="lb"><img alt=""><button type="button">Zamknij</button></dialog>
+<script>
+var IMGS={"snail": "img/snail.jpg", "tree": "img/tree.jpg", "globe": "img/globe.jpg", "party": "img/party.jpg", "sleep": "img/sleep.jpg", "cozy": "img/cozy.jpg", "city": "img/city.jpg", "cloud": "img/cloud.jpg"};
+document.querySelectorAll("img[data-k]").forEach(function(i){i.src=IMGS[i.dataset.k]});
+var g=document.getElementById("gal");
+["snail","tree","globe","party","sleep","cozy","city","cloud"].forEach(function(k){var i=document.createElement("img");i.src=IMGS[k];i.alt="Rysunek kartki";i.dataset.k=k;g.appendChild(i)});
+var lb=document.getElementById("lb"),lbi=lb.querySelector("img");
+document.addEventListener("click",function(e){var t=e.target;if(t.tagName==="IMG"&&t.dataset.k&&(t.closest(".card")||t.closest("#gal"))){lbi.src=t.src;lbi.alt=t.alt;lb.showModal()}});
+lb.addEventListener("click",function(e){if(e.target===lb||e.target.tagName==="BUTTON")lb.close()});
+</script>
+</body>
+</html>
